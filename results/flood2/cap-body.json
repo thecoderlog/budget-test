@@ -1,0 +1,30 @@
+{
+  "properties": {
+    "category": "Cost",
+    "amount": 2.0,
+    "timeGrain": "Daily",
+    "timePeriod": {
+      "startDate": "2026-12-02T00:58:32Z",
+      "endDate": "2026-12-02T20:58:32Z"
+    },
+    "filter": {
+      "additionalInfo": {
+        "name": "deployment",
+        "operator": "In",
+        "values": [
+          "sol-flood2"
+        ]
+      }
+    },
+    "providerProperties": {
+      "actions": {
+        "Block_GreaterThanOrEqualTo_100_Percent": {
+          "type": "Block",
+          "operator": "GreaterThanOrEqualTo",
+          "threshold": 100,
+          "thresholdType": "Percentage"
+        }
+      }
+    }
+  }
+}

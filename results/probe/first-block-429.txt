@@ -1,0 +1,48 @@
+# sent 2026-12-01T17:01:27.683Z; GUIDs and endpoint masked, otherwise as received
+HTTP 429
+Content-Length: 154
+Connection: close
+Content-Type: application/json
+Date: Tue, 01 Dec 2026 17:01:28 GMT
+Server: istio-envoy
+Retry-After: 30
+Vary: Origin
+azureai-fe-is-streaming: False
+azureai-fe-offer-type: paygo
+skip-error-remapping: true
+x-ms-allotted-budget: 0.5
+x-ms-applicable-policy-id: /subscriptions/<guid>/resourceGroups/your-rg/providers/Microsoft.CognitiveServices/accounts/yourresource/costControls/bud33-probe
+x-ms-available-pre-call-budget: 0
+x-ms-budget-cause: budget_exceeded
+x-ms-budget-state: degraded
+x-ms-budget-window-reset: 2026-12-02T00:00:00.0000000+00:00
+x-ms-cost-control-type: Cost
+x-ms-fe-error: true
+x-ms-is-spilled-over: false
+x-ms-rai-invoked: true
+x-ratelimit-abusepenalty-active: False
+x-ratelimit-key: sol-flood33
+x-ratelimit-limit-requests: 300
+x-ratelimit-limit-tokens: 300000
+x-ratelimit-remaining-requests: 299
+x-ratelimit-remaining-tokens: 299958
+x-ratelimit-renewalperiod-requests: 60
+x-ratelimit-renewalperiod-tokens: 60
+x-ratelimit-reset-requests: 0
+x-ratelimit-reset-tokens: 0
+x-request-id: <guid>
+apim-request-id: <guid>
+x-http2-stream-id: 193
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+x-ms-client-request-id: Not-Set
+X-Content-Type-Options: nosniff
+x-ms-region: West US 3
+
+{
+  "error": {
+    "message": "Budget exceeded for cost control.",
+    "type": "too_many_requests",
+    "param": null,
+    "code": "budget_exceeded"
+  }
+}

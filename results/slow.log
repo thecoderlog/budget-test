@@ -1,0 +1,82 @@
+  cap bud33-slow: $2.00 on sol-slow33, created 2026-12-02T00:49:06.320Z
+00:49:06.320 slow   #1    200    3.3s out=4     ours=$0.0001 foundry_left=2 
+  cap is live after 3 s; Foundry says 2 left of 2
+00:49:09.637 slow   #2    200   80.6s out=4000  ours=$0.0401 foundry_left=1.999942 
+00:50:30.313 slow   #3    200   81.6s out=4000  ours=$0.0802 foundry_left=1.959862 
+00:51:51.959 slow   #4    200   85.0s out=4000  ours=$0.1203 foundry_left=1.959862 
+00:53:16.969 slow   #5    200   75.5s out=4000  ours=$0.1604 foundry_left=1.879694 
+00:54:32.523 slow   #6    200   83.7s out=4000  ours=$0.2005 foundry_left=1.879694 
+00:55:56.265 slow   #7    200   86.8s out=4000  ours=$0.2406 foundry_left=1.839614 
+00:57:23.086 slow   #8    200   83.0s out=4000  ours=$0.2806 foundry_left=1.79953 
+00:58:46.137 slow   #9    200   87.7s out=4000  ours=$0.3207 foundry_left=1.719366 
+01:00:13.858 slow   #10   200   83.4s out=4000  ours=$0.3608 foundry_left=1.679284 
+01:01:37.263 slow   #11   200   83.5s out=4000  ours=$0.4009 foundry_left=1.6392 
+01:03:00.847 slow   #12   200   87.7s out=4000  ours=$0.4410 foundry_left=1.59912 
+01:04:28.617 slow   #13   200   82.7s out=4000  ours=$0.4811 foundry_left=1.59912 
+01:05:51.377 slow   #14   200   84.5s out=4000  ours=$0.5211 foundry_left=1.559034 
+01:07:15.882 slow   #15   200   77.0s out=4000  ours=$0.5612 foundry_left=1.478862 
+01:08:32.911 slow   #16   200   81.7s out=4000  ours=$0.6013 foundry_left=1.438776 
+01:09:54.619 slow   #17   200   79.0s out=4000  ours=$0.6414 foundry_left=1.398692 
+01:11:13.694 slow   #18   200   79.6s out=4000  ours=$0.6815 foundry_left=1.358606 
+01:12:33.358 slow   #19   200   79.8s out=4000  ours=$0.7216 foundry_left=1.358606 
+01:13:53.249 slow   #20   200   83.4s out=4000  ours=$0.7616 foundry_left=1.318524 
+01:15:16.711 slow   #21   200   78.8s out=4000  ours=$0.8017 foundry_left=1.238358 
+01:16:35.597 slow   #22   200   84.7s out=4000  ours=$0.8418 foundry_left=1.198278 
+01:18:00.371 slow   #23   200   84.0s out=4000  ours=$0.8819 foundry_left=1.198278 
+01:19:24.453 slow   #24   200   80.3s out=4000  ours=$0.9220 foundry_left=1.118106 
+01:20:44.810 slow   #25   200   81.2s out=4000  ours=$0.9621 foundry_left=1.078026 
+01:22:06.106 slow   #26   200   87.6s out=4000  ours=$1.0021 foundry_left=1.03794 
+01:23:33.774 slow   #27   200   83.4s out=4000  ours=$1.0422 foundry_left=0.997858 
+01:24:57.239 slow   #28   200   86.9s out=4000  ours=$1.0823 foundry_left=0.997858 
+01:26:24.153 slow   #29   200   80.3s out=4000  ours=$1.1224 foundry_left=0.957774 
+01:27:44.459 slow   #30   200   85.2s out=4000  ours=$1.1625 foundry_left=0.877608 
+01:29:09.754 slow   #31   200   83.1s out=4000  ours=$1.2026 foundry_left=0.837524 
+01:30:32.865 slow   #32   200   79.3s out=4000  ours=$1.2426 foundry_left=0.837524 
+01:31:52.248 slow   #33   200   80.5s out=4000  ours=$1.2827 foundry_left=0.757358 
+01:33:12.764 slow   #34   200   82.6s out=4000  ours=$1.3228 foundry_left=0.717272 
+01:34:35.388 slow   #35   200   75.7s out=4000  ours=$1.3629 foundry_left=0.677188 
+01:35:51.128 slow   #36   200   79.7s out=4000  ours=$1.4030 foundry_left=0.637108 
+01:37:10.852 slow   #37   200   78.2s out=4000  ours=$1.4431 foundry_left=0.637108 
+01:38:29.111 slow   #38   200   84.5s out=4000  ours=$1.4831 foundry_left=0.55694 
+01:39:53.602 slow   #39   200   86.0s out=4000  ours=$1.5232 foundry_left=0.55694 
+01:41:19.662 slow   #40   200   89.6s out=4000  ours=$1.5633 foundry_left=0.516858 
+01:42:49.324 slow   #41   200   86.8s out=4000  ours=$1.6034 foundry_left=0.43669 
+01:44:16.224 slow   #42   200   82.1s out=4000  ours=$1.6435 foundry_left=0.43669 
+01:45:38.366 slow   #43   200   87.0s out=4000  ours=$1.6836 foundry_left=0.396604 
+01:47:05.446 slow   #44   200   83.8s out=4000  ours=$1.7236 foundry_left=0.356518 
+01:48:29.281 slow   #45   200   80.3s out=4000  ours=$1.7637 foundry_left=0.27635 
+01:49:49.585 slow   #46   200   82.9s out=4000  ours=$1.8038 foundry_left=0.236264 
+01:51:12.576 slow   #47   200   85.5s out=4000  ours=$1.8439 foundry_left=0.196178 
+01:52:38.148 slow   #48   200   80.9s out=4000  ours=$1.8840 foundry_left=0.156096 
+01:53:59.115 slow   #49   200   91.5s out=4000  ours=$1.9241 foundry_left=0.116014 
+01:55:30.674 slow   #50   200   81.0s out=4000  ours=$1.9642 foundry_left=0.116014 
+01:56:51.694 slow   #51   200   81.1s out=4000  ours=$2.0042 foundry_left=0.035842 
+01:58:12.851 slow   #52   429    1.1s out=None  ours=$2.0042 foundry_left=0 BUDGET BLOCK
+01:58:15.954 slow   #53   429    1.1s out=None  ours=$2.0042 foundry_left=0 BUDGET BLOCK
+01:58:19.067 slow   #54   429    1.1s out=None  ours=$2.0042 foundry_left=0 BUDGET BLOCK
+01:58:22.160 slow   #55   429    1.0s out=None  ours=$2.0042 foundry_left=0 BUDGET BLOCK
+01:58:25.216 slow   #56   429    1.0s out=None  ours=$2.0042 foundry_left=0 BUDGET BLOCK
+01:58:28.269 slow   #57   429    1.0s out=None  ours=$2.0042 foundry_left=0 BUDGET BLOCK
+01:58:31.340 slow   #58   429    1.0s out=None  ours=$2.0042 foundry_left=0 BUDGET BLOCK
+01:58:34.403 slow   #59   429    1.0s out=None  ours=$2.0042 foundry_left=0 BUDGET BLOCK
+01:58:37.462 slow   #60   429    1.0s out=None  ours=$2.0042 foundry_left=0 BUDGET BLOCK
+01:58:40.508 slow   #61   429    1.0s out=None  ours=$2.0042 foundry_left=0 BUDGET BLOCK
+01:58:43.586 slow   #62   429    1.1s out=None  ours=$2.0042 foundry_left=0 BUDGET BLOCK
+01:58:46.706 slow   #63   429    1.0s out=None  ours=$2.0042 foundry_left=0 BUDGET BLOCK
+01:58:49.751 slow   #64   429    1.0s out=None  ours=$2.0042 foundry_left=0 BUDGET BLOCK
+01:58:52.796 slow   #65   429    1.0s out=None  ours=$2.0042 foundry_left=0 BUDGET BLOCK
+01:58:55.867 slow   #66   429    1.1s out=None  ours=$2.0042 foundry_left=0 BUDGET BLOCK
+01:58:59.015 slow   #67   429    1.1s out=None  ours=$2.0042 foundry_left=0 BUDGET BLOCK
+01:59:02.183 slow   #68   429    1.0s out=None  ours=$2.0042 foundry_left=0 BUDGET BLOCK
+01:59:05.237 slow   #69   429    1.0s out=None  ours=$2.0042 foundry_left=0 BUDGET BLOCK
+01:59:08.253 slow   #70   429    1.0s out=None  ours=$2.0042 foundry_left=0 BUDGET BLOCK
+01:59:11.277 slow   #71   429    1.1s out=None  ours=$2.0042 foundry_left=0 BUDGET BLOCK
+  stop launching: 60 s of tries after the first block
+# Week 33 budget cap runs (our own count)
+
+Written 2026-12-02T01:59:14.390Z. Money = response usage x retail price table in bud33.py.
+
+| lane | cap | spent | past cap | at 1st block | in flight then | 200s sent after block | 200s with no cap headers | s cap->block | blocks | rate 429 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| slow (sol-slow33, 1 at once) | $2.00 | $2.0042 | $0.0042 | $2.0042 | 0 ($0.0000) | 0 ($0.0000) | 0 of 50 | 0.0 | 20 | 0 |
+wrote results/slow/SUMMARY.md

@@ -1,0 +1,30 @@
+{
+  "properties": {
+    "category": "Cost",
+    "amount": 0.5,
+    "timeGrain": "Daily",
+    "timePeriod": {
+      "startDate": "2026-12-02T00:50:07Z",
+      "endDate": "2026-12-02T20:50:07Z"
+    },
+    "filter": {
+      "additionalInfo": {
+        "name": "deployment",
+        "operator": "In",
+        "values": [
+          "sol-probe2"
+        ]
+      }
+    },
+    "providerProperties": {
+      "actions": {
+        "Block_GreaterThanOrEqualTo_100_Percent": {
+          "type": "Block",
+          "operator": "GreaterThanOrEqualTo",
+          "threshold": 100,
+          "thresholdType": "Percentage"
+        }
+      }
+    }
+  }
+}

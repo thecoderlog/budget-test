@@ -1,0 +1,2 @@
+az failed: az rest --method put --url https://management.azure.com/subscriptions/<guid>/resourceGroups/your-rg/providers/Microsoft.CognitiveServices/accounts/yourresource/costControls/bud33-slow?api-version=2026-11-15-preview --headers Content-Type=application/json --body @results/slow/cap-body.json
+ERROR: Conflict({"error":{"code":"RequestConflict","message":"Another operation is being performed on the parent resource '/subscriptions/<guid>/resourceGroups/your-rg/providers/Microsoft.CognitiveServices/accounts/yourresource'. Please try again later."}})

@@ -1,0 +1,43 @@
+{
+  "etag": "\"<guid>.additional-info\"",
+  "id": "/subscriptions/<guid>/resourceGroups/your-rg/providers/Microsoft.CognitiveServices/accounts/yourresource/costControls/bud33-flood2",
+  "name": "bud33-flood2",
+  "properties": {
+    "amount": 2,
+    "category": "Cost",
+    "filter": {
+      "additionalInfo": {
+        "name": "deployment",
+        "operator": "In",
+        "values": [
+          "sol-flood2"
+        ]
+      }
+    },
+    "provider": "Microsoft.CognitiveServices",
+    "providerProperties": {
+      "actions": {
+        "Block_GreaterThanOrEqualTo_100_Percent": {
+          "operator": "GreaterThanOrEqualTo",
+          "threshold": 100,
+          "thresholdType": "Percentage",
+          "type": "Block"
+        }
+      }
+    },
+    "timeGrain": "Daily",
+    "timePeriod": {
+      "endDate": "2026-12-02T20:58:32Z",
+      "startDate": "2026-12-02T00:58:32Z"
+    }
+  },
+  "systemData": {
+    "createdAt": "2026-12-02T00:58:34.4725768Z",
+    "createdBy": "you@example.com",
+    "createdByType": "User",
+    "lastModifiedAt": "2026-12-02T00:58:34.4725768Z",
+    "lastModifiedBy": "you@example.com",
+    "lastModifiedByType": "User"
+  },
+  "type": "Microsoft.CognitiveServices/accounts/costControls"
+}

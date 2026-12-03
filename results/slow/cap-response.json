@@ -1,0 +1,43 @@
+{
+  "etag": "\"<guid>.additional-info\"",
+  "id": "/subscriptions/<guid>/resourceGroups/your-rg/providers/Microsoft.CognitiveServices/accounts/yourresource/costControls/bud33-slow",
+  "name": "bud33-slow",
+  "properties": {
+    "amount": 2,
+    "category": "Cost",
+    "filter": {
+      "additionalInfo": {
+        "name": "deployment",
+        "operator": "In",
+        "values": [
+          "sol-slow33"
+        ]
+      }
+    },
+    "provider": "Microsoft.CognitiveServices",
+    "providerProperties": {
+      "actions": {
+        "Block_GreaterThanOrEqualTo_100_Percent": {
+          "operator": "GreaterThanOrEqualTo",
+          "threshold": 100,
+          "thresholdType": "Percentage",
+          "type": "Block"
+        }
+      }
+    },
+    "timeGrain": "Daily",
+    "timePeriod": {
+      "endDate": "2026-12-02T20:49:02Z",
+      "startDate": "2026-12-02T00:49:02Z"
+    }
+  },
+  "systemData": {
+    "createdAt": "2026-12-01T17:11:52.0137204Z",
+    "createdBy": "you@example.com",
+    "createdByType": "User",
+    "lastModifiedAt": "2026-12-02T00:49:05.7211026Z",
+    "lastModifiedBy": "you@example.com",
+    "lastModifiedByType": "User"
+  },
+  "type": "Microsoft.CognitiveServices/accounts/costControls"
+}

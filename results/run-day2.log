@@ -1,0 +1,655 @@
+[00:49:02Z] slow lane in the background
+[00:50:02Z] create deployment sol-probe2
+[00:50:07Z] run probe2
+  cap bud33-probe2: $0.50 on sol-probe2, created 2026-12-02T00:50:10.134Z
+00:50:10.134 probe2 #1    200    2.7s out=4     ours=$0.0001 foundry_left=- 
+00:50:42.853 probe2 #2    200    2.6s out=4     ours=$0.0001 foundry_left=- 
+00:51:15.462 probe2 #3    200    2.0s out=4     ours=$0.0002 foundry_left=- 
+00:51:47.522 probe2 #4    200    1.9s out=4     ours=$0.0002 foundry_left=- 
+00:52:19.480 probe2 #5    200    2.2s out=4     ours=$0.0003 foundry_left=- 
+00:52:51.733 probe2 #6    200    2.2s out=4     ours=$0.0003 foundry_left=- 
+00:53:23.958 probe2 #7    200    1.9s out=4     ours=$0.0004 foundry_left=- 
+00:53:55.873 probe2 #8    200    2.5s out=4     ours=$0.0005 foundry_left=- 
+00:54:28.402 probe2 #9    200    2.4s out=4     ours=$0.0005 foundry_left=0.499942 
+  cap is live after 261 s; Foundry says 0.499942 left of 0.5
+00:54:30.952 probe2 #12   200   74.2s out=4000  ours=$0.0406 foundry_left=0.499884 
+00:54:31.282 probe2 #18   200   76.6s out=4000  ours=$0.0807 foundry_left=0.499884 
+00:54:31.005 probe2 #13   200   79.9s out=4000  ours=$0.1208 foundry_left=0.499884 
+00:54:31.060 probe2 #14   200   80.9s out=4000  ours=$0.1608 foundry_left=0.499884 
+00:54:31.392 probe2 #20   200   80.8s out=4000  ours=$0.2009 foundry_left=0.499884 
+00:54:31.114 probe2 #15   200   83.4s out=4000  ours=$0.2410 foundry_left=0.499884 
+00:54:30.856 probe2 #10   200   83.9s out=4000  ours=$0.2811 foundry_left=0.499884 
+00:54:31.226 probe2 #17   200   85.9s out=4000  ours=$0.3212 foundry_left=0.499884 
+00:54:31.446 probe2 #21   200   86.3s out=4000  ours=$0.3613 foundry_left=0.499884 
+00:54:31.337 probe2 #19   200   87.5s out=4000  ours=$0.4013 foundry_left=0.499884 
+00:54:31.170 probe2 #16   200   88.5s out=4000  ours=$0.4414 foundry_left=0.499884 
+00:54:30.899 probe2 #11   200   89.2s out=4000  ours=$0.4815 foundry_left=0.499884 
+00:55:47.934 probe2 #23   200   77.3s out=4000  ours=$0.5216 foundry_left=0.459798 
+00:55:45.154 probe2 #22   200   81.9s out=4000  ours=$0.5617 foundry_left=0.499884 
+00:57:07.098 probe2 #35   429    1.0s out=None  ours=$0.5617 foundry_left=0 BUDGET BLOCK
+00:57:10.166 probe2 #36   429    1.0s out=None  ours=$0.5617 foundry_left=0 BUDGET BLOCK
+00:55:52.034 probe2 #25   200   81.5s out=4000  ours=$0.6018 foundry_left=0.339558 
+00:55:52.180 probe2 #26   200   81.6s out=4000  ours=$0.6419 foundry_left=0.339558 
+00:55:54.518 probe2 #27   200   79.5s out=4000  ours=$0.6819 foundry_left=0.219312 
+00:57:13.217 probe2 #37   429    1.0s out=None  ours=$0.6819 foundry_left=0 BUDGET BLOCK
+00:57:13.614 probe2 #38   429    1.0s out=None  ours=$0.6819 foundry_left=0 BUDGET BLOCK
+00:57:13.823 probe2 #39   429    1.0s out=None  ours=$0.6819 foundry_left=0 BUDGET BLOCK
+00:57:14.077 probe2 #40   429    1.0s out=None  ours=$0.6819 foundry_left=0 BUDGET BLOCK
+00:55:57.194 probe2 #29   200   78.4s out=4000  ours=$0.7220 foundry_left=0.099064 
+00:57:15.646 probe2 #41   429    1.1s out=None  ours=$0.7220 foundry_left=0 BUDGET BLOCK
+00:57:16.279 probe2 #42   429    1.0s out=None  ours=$0.7220 foundry_left=0 BUDGET BLOCK
+00:57:16.665 probe2 #43   429    1.0s out=None  ours=$0.7220 foundry_left=0 BUDGET BLOCK
+00:57:16.856 probe2 #44   429    1.0s out=None  ours=$0.7220 foundry_left=0 BUDGET BLOCK
+00:55:50.900 probe2 #24   200   87.1s out=4000  ours=$0.7621 foundry_left=0.379638 
+00:57:17.120 probe2 #45   429    1.0s out=None  ours=$0.7621 foundry_left=0 BUDGET BLOCK
+00:55:58.820 probe2 #31   200   79.8s out=4000  ours=$0.8022 foundry_left=0.099064 
+00:57:18.063 probe2 #46   429    1.0s out=None  ours=$0.8022 foundry_left=0 BUDGET BLOCK
+00:55:57.797 probe2 #30   200   81.4s out=4000  ours=$0.8423 foundry_left=0.139146 
+00:55:54.761 probe2 #28   200   84.4s out=4000  ours=$0.8824 foundry_left=0.219312 
+00:57:18.664 probe2 #47   429    1.0s out=None  ours=$0.8824 foundry_left=0 BUDGET BLOCK
+00:57:18.757 probe2 #48   429    1.0s out=None  ours=$0.8824 foundry_left=0 BUDGET BLOCK
+00:57:19.213 probe2 #50   429    1.0s out=None  ours=$0.8824 foundry_left=0 BUDGET BLOCK
+00:57:19.194 probe2 #49   429    1.0s out=None  ours=$0.8824 foundry_left=0 BUDGET BLOCK
+00:57:19.316 probe2 #51   429    1.1s out=None  ours=$0.8824 foundry_left=0 BUDGET BLOCK
+00:57:19.716 probe2 #52   429    1.0s out=None  ours=$0.8824 foundry_left=0 BUDGET BLOCK
+00:57:19.897 probe2 #53   429    1.0s out=None  ours=$0.8824 foundry_left=0 BUDGET BLOCK
+00:56:00.151 probe2 #33   200   80.8s out=4000  ours=$0.9224 foundry_left=0.018892 
+00:57:20.186 probe2 #54   429    1.0s out=None  ours=$0.9224 foundry_left=0 BUDGET BLOCK
+00:57:20.946 probe2 #55   429    1.0s out=None  ours=$0.9224 foundry_left=0 BUDGET BLOCK
+00:57:21.110 probe2 #56   429    1.0s out=None  ours=$0.9224 foundry_left=0 BUDGET BLOCK
+00:57:21.738 probe2 #57   429    1.1s out=None  ours=$0.9224 foundry_left=0 BUDGET BLOCK
+00:57:21.792 probe2 #58   429    1.0s out=None  ours=$0.9224 foundry_left=0 BUDGET BLOCK
+00:57:22.246 probe2 #59   429    1.0s out=None  ours=$0.9224 foundry_left=0 BUDGET BLOCK
+00:57:22.255 probe2 #60   429    1.0s out=None  ours=$0.9224 foundry_left=0 BUDGET BLOCK
+00:57:22.480 probe2 #61   429    1.0s out=None  ours=$0.9224 foundry_left=0 BUDGET BLOCK
+00:57:22.798 probe2 #62   429    1.0s out=None  ours=$0.9224 foundry_left=0 BUDGET BLOCK
+00:57:22.942 probe2 #63   429    1.1s out=None  ours=$0.9224 foundry_left=0 BUDGET BLOCK
+00:57:23.255 probe2 #64   429    1.1s out=None  ours=$0.9224 foundry_left=0 BUDGET BLOCK
+00:57:24.010 probe2 #65   429    1.1s out=None  ours=$0.9224 foundry_left=0 BUDGET BLOCK
+00:57:24.181 probe2 #66   429    1.1s out=None  ours=$0.9224 foundry_left=0 BUDGET BLOCK
+00:57:24.863 probe2 #68   429    1.0s out=None  ours=$0.9224 foundry_left=0 BUDGET BLOCK
+00:57:24.844 probe2 #67   429    1.0s out=None  ours=$0.9224 foundry_left=0 BUDGET BLOCK
+00:57:25.318 probe2 #70   429    1.0s out=None  ours=$0.9224 foundry_left=0 BUDGET BLOCK
+00:57:25.317 probe2 #69   429    1.0s out=None  ours=$0.9224 foundry_left=0 BUDGET BLOCK
+00:57:25.535 probe2 #71   429    1.0s out=None  ours=$0.9224 foundry_left=0 BUDGET BLOCK
+00:57:25.865 probe2 #72   429    1.0s out=None  ours=$0.9224 foundry_left=0 BUDGET BLOCK
+00:57:26.062 probe2 #73   429    1.0s out=None  ours=$0.9224 foundry_left=0 BUDGET BLOCK
+00:57:26.435 probe2 #74   429    1.0s out=None  ours=$0.9224 foundry_left=0 BUDGET BLOCK
+00:57:27.117 probe2 #75   429    1.0s out=None  ours=$0.9224 foundry_left=0 BUDGET BLOCK
+00:57:27.310 probe2 #76   429    1.0s out=None  ours=$0.9224 foundry_left=0 BUDGET BLOCK
+00:55:59.683 probe2 #32   200   89.0s out=4000  ours=$0.9625 foundry_left=0.018892 
+00:57:27.936 probe2 #78   429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:27.935 probe2 #77   429    1.1s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:28.398 probe2 #80   429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:28.397 probe2 #79   429    1.1s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:28.598 probe2 #81   429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:28.764 probe2 #82   429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:28.917 probe2 #83   429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:29.150 probe2 #84   429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:29.508 probe2 #85   429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:30.195 probe2 #86   429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:30.386 probe2 #87   429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:31.006 probe2 #88   429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:31.025 probe2 #89   429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:31.441 probe2 #90   429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:31.560 probe2 #91   429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:31.638 probe2 #92   429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:31.807 probe2 #93   429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:31.961 probe2 #94   429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:32.224 probe2 #95   429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:32.601 probe2 #96   429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:33.261 probe2 #97   429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:33.443 probe2 #98   429    1.3s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:34.086 probe2 #99   429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:34.087 probe2 #100  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:34.490 probe2 #101  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:34.624 probe2 #102  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:34.682 probe2 #103  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:34.892 probe2 #104  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:35.002 probe2 #105  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:35.308 probe2 #106  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:35.644 probe2 #107  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:36.333 probe2 #108  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:36.769 probe2 #109  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:37.113 probe2 #110  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:37.132 probe2 #111  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:37.524 probe2 #112  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:37.682 probe2 #113  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:37.739 probe2 #114  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:37.920 probe2 #115  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:38.090 probe2 #116  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:38.383 probe2 #117  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:38.728 probe2 #118  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:39.385 probe2 #119  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:39.848 probe2 #120  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:40.176 probe2 #121  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:40.195 probe2 #122  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:40.560 probe2 #123  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:40.796 probe2 #125  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:40.787 probe2 #124  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:40.936 probe2 #126  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:41.170 probe2 #127  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:41.429 probe2 #128  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:41.763 probe2 #129  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:42.450 probe2 #130  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:42.889 probe2 #131  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:43.240 probe2 #133  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:43.239 probe2 #132  429    1.1s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:43.595 probe2 #134  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:43.837 probe2 #136  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:43.816 probe2 #135  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:43.977 probe2 #137  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:44.237 probe2 #138  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:44.495 probe2 #139  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:44.847 probe2 #140  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:45.509 probe2 #141  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:45.932 probe2 #142  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:46.282 probe2 #143  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:46.345 probe2 #144  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:46.616 probe2 #145  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:46.900 probe2 #147  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:46.891 probe2 #146  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:46.993 probe2 #148  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:47.279 probe2 #149  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:47.578 probe2 #150  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:47.929 probe2 #151  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:49.004 probe2 #153  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:49.345 probe2 #154  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:48.553 probe2 #152  429    1.8s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:49.375 probe2 #155  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:49.633 probe2 #156  429    1.2s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:49.982 probe2 #157  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:49.983 probe2 #158  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:50.051 probe2 #159  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:50.313 probe2 #160  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:50.617 probe2 #161  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:50.969 probe2 #162  429    1.1s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:52.050 probe2 #163  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:52.400 probe2 #165  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:52.407 probe2 #166  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:52.372 probe2 #164  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:52.862 probe2 #167  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:53.036 probe2 #168  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:53.037 probe2 #169  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:53.073 probe2 #170  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:53.384 probe2 #171  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:53.667 probe2 #172  429    1.1s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:54.085 probe2 #173  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:55.101 probe2 #174  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:55.468 probe2 #177  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:55.468 probe2 #176  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:55.445 probe2 #175  429    1.1s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:55.900 probe2 #178  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:56.096 probe2 #180  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:56.116 probe2 #181  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:56.094 probe2 #179  429    1.1s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:56.437 probe2 #182  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:56.789 probe2 #183  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:57.135 probe2 #184  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:58.164 probe2 #185  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:58.505 probe2 #186  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:58.524 probe2 #187  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:58.604 probe2 #188  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:58.922 probe2 #189  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:59.176 probe2 #192  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:59.136 probe2 #190  429    1.1s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:59.162 probe2 #191  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:59.477 probe2 #193  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:57:59.831 probe2 #194  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:58:00.215 probe2 #195  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:58:01.209 probe2 #196  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:58:01.570 probe2 #197  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:58:01.602 probe2 #199  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:58:01.579 probe2 #198  429    1.1s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:58:01.974 probe2 #200  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:58:02.279 probe2 #203  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:58:02.277 probe2 #201  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:58:02.278 probe2 #202  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:58:02.520 probe2 #204  429    1.1s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:58:02.883 probe2 #205  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:58:03.268 probe2 #206  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:58:04.280 probe2 #207  429    1.1s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:58:04.651 probe2 #209  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:58:04.632 probe2 #208  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:58:04.666 probe2 #210  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:58:05.020 probe2 #211  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:58:05.350 probe2 #214  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:58:05.336 probe2 #213  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:58:05.335 probe2 #212  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:58:05.703 probe2 #215  429    1.1s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:58:05.942 probe2 #216  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+00:58:06.305 probe2 #217  429    1.0s out=None  ours=$0.9625 foundry_left=0 BUDGET BLOCK
+  stop launching: 60 s of tries after the first block
+00:57:05.236 probe2 #34   200   86.9s out=4000  ours=$1.0026 foundry_left=0.018892 
+# Week 33 budget cap runs (our own count)
+
+Written 2026-12-02T00:58:32.168Z. Money = response usage x retail price table in bud33.py.
+
+| lane | cap | spent | past cap | at 1st block | in flight then | 200s sent after block | 200s with no cap headers | s cap->block | blocks | rate 429 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| probe2 (sol-probe2, 12 at once) | $0.50 | $1.0026 | $0.5026 | $0.5617 | 11 ($0.4409) | 0 ($0.0000) | 0 of 25 | 1.9 | 183 | 0 |
+wrote results/probe2/SUMMARY.md
+[00:58:32Z] run flood2 on sol-flood2
+  cap bud33-flood2: $2.00 on sol-flood2, created 2026-12-02T00:58:35.074Z
+00:58:35.074 flood2 #1    200    2.2s out=5     ours=$0.0001 foundry_left=- 
+00:59:07.295 flood2 #2    200    1.8s out=4     ours=$0.0001 foundry_left=- 
+00:59:39.123 flood2 #3    200    2.0s out=4     ours=$0.0002 foundry_left=- 
+01:00:11.180 flood2 #4    200    2.2s out=4     ours=$0.0002 foundry_left=- 
+01:00:43.406 flood2 #5    200    2.2s out=5     ours=$0.0003 foundry_left=- 
+01:01:15.669 flood2 #6    200    1.9s out=4     ours=$0.0004 foundry_left=- 
+01:01:47.561 flood2 #7    200    2.0s out=4     ours=$0.0004 foundry_left=- 
+01:02:19.589 flood2 #8    200    2.0s out=4     ours=$0.0005 foundry_left=- 
+01:02:51.574 flood2 #9    200    2.2s out=4     ours=$0.0005 foundry_left=- 
+01:03:23.760 flood2 #10   200    2.4s out=5     ours=$0.0006 foundry_left=- 
+01:03:56.137 flood2 #11   200    2.2s out=4     ours=$0.0007 foundry_left=- 
+01:04:28.339 flood2 #12   200    1.9s out=4     ours=$0.0007 foundry_left=- 
+01:05:00.264 flood2 #13   200    2.6s out=4     ours=$0.0008 foundry_left=- 
+01:05:32.851 flood2 #14   200    2.1s out=4     ours=$0.0008 foundry_left=- 
+01:06:04.918 flood2 #15   200    2.4s out=4     ours=$0.0009 foundry_left=- 
+01:06:37.273 flood2 #16   200    2.3s out=4     ours=$0.0010 foundry_left=- 
+01:07:09.594 flood2 #17   200    2.0s out=4     ours=$0.0010 foundry_left=- 
+01:07:41.573 flood2 #18   200    2.1s out=4     ours=$0.0011 foundry_left=- 
+01:08:13.738 flood2 #19   200    1.9s out=4     ours=$0.0011 foundry_left=- 
+01:08:45.622 flood2 #20   200    2.2s out=4     ours=$0.0012 foundry_left=- 
+01:09:17.860 flood2 #21   200    2.4s out=4     ours=$0.0012 foundry_left=1.998878 
+  cap is live after 645 s; Foundry says 1.998878 left of 2
+01:09:20.542 flood2 #26   200   75.2s out=4000  ours=$0.0413 foundry_left=1.99882 
+01:09:21.083 flood2 #35   200   74.7s out=4000  ours=$0.0814 foundry_left=1.99882 
+01:09:22.526 flood2 #59   200   75.0s out=4000  ours=$0.1215 foundry_left=- 
+01:09:22.226 flood2 #54   200   75.5s out=4000  ours=$0.1616 foundry_left=1.99882 
+01:09:21.443 flood2 #41   200   76.9s out=4000  ours=$0.2017 foundry_left=1.99882 
+01:09:20.422 flood2 #24   200   78.3s out=4000  ours=$0.2417 foundry_left=- 
+01:09:21.383 flood2 #40   200   77.6s out=4000  ours=$0.2818 foundry_left=- 
+01:09:21.563 flood2 #43   200   77.6s out=4000  ours=$0.3219 foundry_left=- 
+01:09:21.264 flood2 #38   200   78.0s out=4000  ours=$0.3620 foundry_left=1.99882 
+01:09:20.785 flood2 #30   200   78.7s out=4000  ours=$0.4021 foundry_left=1.99882 
+01:09:21.323 flood2 #39   200   78.3s out=4000  ours=$0.4422 foundry_left=1.99882 
+01:09:22.287 flood2 #55   200   77.5s out=4000  ours=$0.4822 foundry_left=1.99882 
+01:09:20.663 flood2 #28   200   79.2s out=4000  ours=$0.5223 foundry_left=1.99882 
+01:09:20.602 flood2 #27   200   79.9s out=4000  ours=$0.5624 foundry_left=1.99882 
+01:09:21.143 flood2 #36   200   79.5s out=4000  ours=$0.6025 foundry_left=- 
+01:09:22.046 flood2 #51   200   78.8s out=4000  ours=$0.6426 foundry_left=- 
+01:09:21.745 flood2 #46   200   79.1s out=4000  ours=$0.6827 foundry_left=1.99882 
+01:09:20.723 flood2 #29   200   80.2s out=4000  ours=$0.7227 foundry_left=- 
+01:09:21.023 flood2 #34   200   80.0s out=4000  ours=$0.7628 foundry_left=1.99882 
+01:09:21.504 flood2 #42   200   79.6s out=4000  ours=$0.8029 foundry_left=1.99882 
+01:09:22.347 flood2 #56   200   79.1s out=4000  ours=$0.8430 foundry_left=1.99882 
+01:09:22.646 flood2 #61   200   78.9s out=4000  ours=$0.8831 foundry_left=1.99882 
+01:09:22.767 flood2 #63   200   79.0s out=4000  ours=$0.9232 foundry_left=1.99882 
+01:09:23.007 flood2 #67   200   79.1s out=4000  ours=$0.9633 foundry_left=1.99882 
+01:09:21.985 flood2 #50   200   80.5s out=4000  ours=$1.0033 foundry_left=1.99882 
+01:09:21.624 flood2 #44   200   81.0s out=4000  ours=$1.0434 foundry_left=1.99882 
+01:09:20.323 flood2 #22   200   82.5s out=4000  ours=$1.0835 foundry_left=1.99882 
+01:09:22.467 flood2 #58   200   80.6s out=4000  ours=$1.1236 foundry_left=1.99882 
+01:09:21.685 flood2 #45   200   81.5s out=4000  ours=$1.1637 foundry_left=1.99882 
+01:09:22.166 flood2 #53   200   81.3s out=4000  ours=$1.2038 foundry_left=1.99882 
+01:09:22.887 flood2 #65   200   80.7s out=4000  ours=$1.2438 foundry_left=1.99882 
+01:09:23.128 flood2 #69   200   80.7s out=4000  ours=$1.2839 foundry_left=1.99882 
+01:09:22.407 flood2 #57   200   81.5s out=4000  ours=$1.3240 foundry_left=1.99882 
+01:09:20.362 flood2 #23   200   83.7s out=4000  ours=$1.3641 foundry_left=1.99882 
+01:09:22.586 flood2 #60   200   81.7s out=4000  ours=$1.4042 foundry_left=1.99882 
+01:09:20.905 flood2 #32   200   83.4s out=4000  ours=$1.4443 foundry_left=1.99882 
+01:09:20.481 flood2 #25   200   84.3s out=4000  ours=$1.4843 foundry_left=1.99882 
+01:09:21.865 flood2 #48   200   83.1s out=4000  ours=$1.5244 foundry_left=1.99882 
+01:09:21.804 flood2 #47   200   83.6s out=4000  ours=$1.5645 foundry_left=1.99882 
+01:09:21.203 flood2 #37   200   85.0s out=4000  ours=$1.6046 foundry_left=1.99882 
+01:09:20.965 flood2 #33   200   85.6s out=4000  ours=$1.6447 foundry_left=1.99882 
+01:09:22.828 flood2 #64   200   84.3s out=4000  ours=$1.6848 foundry_left=1.99882 
+01:09:21.925 flood2 #49   200   85.3s out=4000  ours=$1.7249 foundry_left=1.99882 
+01:09:20.844 flood2 #31   200   86.6s out=4000  ours=$1.7649 foundry_left=1.99882 
+01:09:22.947 flood2 #66   200   84.6s out=4000  ours=$1.8050 foundry_left=1.99882 
+01:09:22.708 flood2 #62   200   85.1s out=4000  ours=$1.8451 foundry_left=1.99882 
+01:09:22.106 flood2 #52   200   86.7s out=4000  ours=$1.8852 foundry_left=1.99882 
+01:09:23.068 flood2 #68   200   86.2s out=4000  ours=$1.9253 foundry_left=- 
+01:10:35.738 flood2 #70   200   74.2s out=4000  ours=$1.9654 foundry_left=1.99882 
+01:10:37.614 flood2 #72   200   75.8s out=4000  ours=$2.0055 foundry_left=1.878574 
+01:10:39.324 flood2 #78   200   74.7s out=4000  ours=$2.0455 foundry_left=- 
+01:10:38.765 flood2 #75   200   76.0s out=4000  ours=$2.0856 foundry_left=- 
+01:11:54.056 flood2 #120  429    1.0s out=None  ours=$2.0856 foundry_left=0 BUDGET BLOCK
+01:11:54.751 flood2 #121  429    1.4s out=None  ours=$2.0856 foundry_left=0 BUDGET BLOCK
+01:10:40.856 flood2 #86   200   75.9s out=4000  ours=$2.1257 foundry_left=1.23724 
+01:10:40.840 flood2 #85   200   76.0s out=4000  ours=$2.1658 foundry_left=- 
+01:10:40.980 flood2 #87   200   76.2s out=4000  ours=$2.2059 foundry_left=1.23724 
+01:10:41.612 flood2 #91   200   75.7s out=4000  ours=$2.2459 foundry_left=1.116982 
+01:10:39.009 flood2 #76   200   78.5s out=4000  ours=$2.2860 foundry_left=- 
+01:11:56.826 flood2 #122  429    1.0s out=None  ours=$2.2860 foundry_left=0 BUDGET BLOCK
+01:11:56.884 flood2 #123  429    1.0s out=None  ours=$2.2860 foundry_left=0 BUDGET BLOCK
+01:10:41.167 flood2 #89   200   76.8s out=4000  ours=$2.3261 foundry_left=1.23724 
+01:11:57.136 flood2 #124  429    1.0s out=None  ours=$2.3261 foundry_left=0 BUDGET BLOCK
+01:10:40.998 flood2 #88   200   77.2s out=4000  ours=$2.3662 foundry_left=1.23724 
+01:11:57.260 flood2 #125  429    1.0s out=None  ours=$2.3662 foundry_left=0 BUDGET BLOCK
+01:11:57.395 flood2 #126  429    1.0s out=None  ours=$2.3662 foundry_left=0 BUDGET BLOCK
+01:11:57.525 flood2 #127  429    1.0s out=None  ours=$2.3662 foundry_left=0 BUDGET BLOCK
+01:11:57.961 flood2 #128  429    1.0s out=None  ours=$2.3662 foundry_left=0 BUDGET BLOCK
+01:11:58.260 flood2 #130  429    1.0s out=None  ours=$2.3662 foundry_left=0 BUDGET BLOCK
+01:10:40.683 flood2 #84   200   78.6s out=4000  ours=$2.4063 foundry_left=1.23724 
+01:11:58.259 flood2 #129  429    1.1s out=None  ours=$2.4063 foundry_left=0 BUDGET BLOCK
+01:10:35.866 flood2 #71   200   83.9s out=4000  ours=$2.4464 foundry_left=1.99882 
+01:10:41.863 flood2 #92   200   78.2s out=4000  ours=$2.4865 foundry_left=1.03681 
+01:10:39.217 flood2 #77   200   80.9s out=4000  ours=$2.5265 foundry_left=1.718238 
+01:10:44.061 flood2 #103  200   76.2s out=4000  ours=$2.5666 foundry_left=0.635968 
+01:10:42.635 flood2 #95   200   77.6s out=4000  ours=$2.6067 foundry_left=- 
+01:11:59.329 flood2 #131  429    1.0s out=None  ours=$2.6067 foundry_left=0 BUDGET BLOCK
+01:10:43.876 flood2 #101  200   76.6s out=4000  ours=$2.6468 foundry_left=0.635968 
+01:10:39.673 flood2 #80   200   81.1s out=4000  ours=$2.6869 foundry_left=1.638076 
+01:11:59.761 flood2 #132  429    1.0s out=None  ours=$2.6869 foundry_left=0 BUDGET BLOCK
+01:10:40.509 flood2 #83   200   80.3s out=4000  ours=$2.7270 foundry_left=1.397568 
+01:11:59.891 flood2 #133  429    1.0s out=None  ours=$2.7270 foundry_left=0 BUDGET BLOCK
+01:10:43.585 flood2 #100  200   77.3s out=4000  ours=$2.7671 foundry_left=0.676054 
+01:11:59.933 flood2 #134  429    1.0s out=None  ours=$2.7671 foundry_left=0 BUDGET BLOCK
+01:12:00.150 flood2 #135  429    1.0s out=None  ours=$2.7671 foundry_left=0 BUDGET BLOCK
+01:10:38.346 flood2 #74   200   82.8s out=4000  ours=$2.8071 foundry_left=1.838494 
+01:10:37.812 flood2 #73   200   83.4s out=4000  ours=$2.8472 foundry_left=- 
+01:12:00.182 flood2 #137  429    1.0s out=None  ours=$2.8472 foundry_left=0 BUDGET BLOCK
+01:12:00.236 flood2 #138  429    1.0s out=None  ours=$2.8472 foundry_left=0 BUDGET BLOCK
+01:12:00.284 flood2 #140  429    1.0s out=None  ours=$2.8472 foundry_left=0 BUDGET BLOCK
+01:12:00.268 flood2 #139  429    1.0s out=None  ours=$2.8472 foundry_left=0 BUDGET BLOCK
+01:10:46.202 flood2 #109  200   75.2s out=4000  ours=$2.8873 foundry_left=0.395464 
+01:12:00.468 flood2 #141  429    1.0s out=None  ours=$2.8873 foundry_left=0 BUDGET BLOCK
+01:10:43.130 flood2 #97   200   78.4s out=4000  ours=$2.9274 foundry_left=0.83639 
+01:12:00.511 flood2 #142  429    1.0s out=None  ours=$2.9274 foundry_left=0 BUDGET BLOCK
+01:12:00.779 flood2 #144  429    1.0s out=None  ours=$2.9274 foundry_left=0 BUDGET BLOCK
+01:12:01.010 flood2 #147  429    1.0s out=None  ours=$2.9274 foundry_left=0 BUDGET BLOCK
+01:10:45.474 flood2 #108  200   76.6s out=4000  ours=$2.9675 foundry_left=- 
+01:12:01.227 flood2 #149  429    1.0s out=None  ours=$2.9675 foundry_left=0 BUDGET BLOCK
+01:12:01.226 flood2 #148  429    1.0s out=None  ours=$2.9675 foundry_left=0 BUDGET BLOCK
+01:12:01.297 flood2 #150  429    1.0s out=None  ours=$2.9675 foundry_left=0 BUDGET BLOCK
+01:12:01.355 flood2 #151  429    1.0s out=None  ours=$2.9675 foundry_left=0 BUDGET BLOCK
+01:12:01.401 flood2 #152  429    1.0s out=None  ours=$2.9675 foundry_left=0 BUDGET BLOCK
+01:12:01.540 flood2 #153  429    1.0s out=None  ours=$2.9675 foundry_left=0 BUDGET BLOCK
+01:10:42.869 flood2 #96   200   80.0s out=4000  ours=$3.0076 foundry_left=0.916556 
+01:10:47.254 flood2 #112  200   75.8s out=4000  ours=$3.0476 foundry_left=- 
+01:12:02.106 flood2 #154  429    1.0s out=None  ours=$3.0476 foundry_left=0 BUDGET BLOCK
+01:10:43.555 flood2 #99   200   79.6s out=4000  ours=$3.0877 foundry_left=0.75622 
+01:12:02.391 flood2 #155  429    1.1s out=None  ours=$3.0877 foundry_left=0 BUDGET BLOCK
+01:10:39.794 flood2 #81   200   83.7s out=4000  ours=$3.1278 foundry_left=1.638076 
+01:10:44.393 flood2 #105  200   79.2s out=4000  ours=$3.1679 foundry_left=0.595882 
+01:12:02.800 flood2 #156  429    1.0s out=None  ours=$3.1679 foundry_left=0 BUDGET BLOCK
+01:12:02.915 flood2 #158  429    1.0s out=None  ours=$3.1679 foundry_left=0 BUDGET BLOCK
+01:10:45.037 flood2 #107  200   78.9s out=4000  ours=$3.2080 foundry_left=- 
+01:12:02.992 flood2 #159  429    1.0s out=None  ours=$3.2080 foundry_left=0 BUDGET BLOCK
+01:12:03.090 flood2 #160  429    1.0s out=None  ours=$3.2080 foundry_left=0 BUDGET BLOCK
+01:12:03.170 flood2 #161  429    1.0s out=None  ours=$3.2080 foundry_left=0 BUDGET BLOCK
+01:12:03.202 flood2 #162  429    1.0s out=None  ours=$3.2080 foundry_left=0 BUDGET BLOCK
+01:12:03.254 flood2 #163  429    1.0s out=None  ours=$3.2080 foundry_left=0 BUDGET BLOCK
+01:12:03.269 flood2 #164  429    1.0s out=None  ours=$3.2080 foundry_left=0 BUDGET BLOCK
+01:12:03.295 flood2 #166  429    1.0s out=None  ours=$3.2080 foundry_left=0 BUDGET BLOCK
+01:12:03.294 flood2 #165  429    1.1s out=None  ours=$3.2080 foundry_left=0 BUDGET BLOCK
+01:10:42.157 flood2 #93   200   82.2s out=4000  ours=$3.2481 foundry_left=0.996726 
+01:12:03.514 flood2 #167  429    1.0s out=None  ours=$3.2481 foundry_left=0 BUDGET BLOCK
+01:12:03.530 flood2 #168  429    1.0s out=None  ours=$3.2481 foundry_left=0 BUDGET BLOCK
+01:12:03.542 flood2 #169  429    1.0s out=None  ours=$3.2481 foundry_left=0 BUDGET BLOCK
+01:12:03.629 flood2 #170  429    1.0s out=None  ours=$3.2481 foundry_left=0 BUDGET BLOCK
+01:10:43.251 flood2 #98   200   81.6s out=4000  ours=$3.2881 foundry_left=0.83639 
+01:12:03.831 flood2 #171  429    1.0s out=None  ours=$3.2881 foundry_left=0 BUDGET BLOCK
+01:12:03.959 flood2 #172  429    1.0s out=None  ours=$3.2881 foundry_left=0 BUDGET BLOCK
+01:12:04.067 flood2 #173  429    1.1s out=None  ours=$3.2881 foundry_left=0 BUDGET BLOCK
+01:12:04.297 flood2 #174  429    1.0s out=None  ours=$3.2881 foundry_left=0 BUDGET BLOCK
+01:12:04.343 flood2 #176  429    1.0s out=None  ours=$3.2881 foundry_left=0 BUDGET BLOCK
+01:12:04.392 flood2 #177  429    1.0s out=None  ours=$3.2881 foundry_left=0 BUDGET BLOCK
+01:12:04.439 flood2 #178  429    1.0s out=None  ours=$3.2881 foundry_left=0 BUDGET BLOCK
+01:12:04.439 flood2 #179  429    1.0s out=None  ours=$3.2881 foundry_left=0 BUDGET BLOCK
+01:10:44.841 flood2 #106  200   80.6s out=4000  ours=$3.3282 foundry_left=0.475636 
+01:12:04.588 flood2 #180  429    1.0s out=None  ours=$3.3282 foundry_left=0 BUDGET BLOCK
+01:10:39.949 flood2 #82   200   85.8s out=4000  ours=$3.3683 foundry_left=1.59799 
+01:10:41.481 flood2 #90   200   84.3s out=4000  ours=$3.4084 foundry_left=1.197154 
+01:12:04.873 flood2 #181  429    1.0s out=None  ours=$3.4084 foundry_left=0 BUDGET BLOCK
+01:10:39.476 flood2 #79   200   86.5s out=4000  ours=$3.4485 foundry_left=1.638076 
+01:12:05.163 flood2 #182  429    1.0s out=None  ours=$3.4485 foundry_left=0 BUDGET BLOCK
+01:12:05.506 flood2 #184  429    1.0s out=None  ours=$3.4485 foundry_left=0 BUDGET BLOCK
+01:10:44.392 flood2 #104  200   82.4s out=4000  ours=$3.4886 foundry_left=0.595882 
+01:12:05.854 flood2 #185  429    1.0s out=None  ours=$3.4886 foundry_left=0 BUDGET BLOCK
+01:12:05.856 flood2 #186  429    1.0s out=None  ours=$3.4886 foundry_left=0 BUDGET BLOCK
+01:12:05.863 flood2 #187  429    1.0s out=None  ours=$3.4886 foundry_left=0 BUDGET BLOCK
+01:10:42.497 flood2 #94   200   84.5s out=4000  ours=$3.5286 foundry_left=0.956642 
+01:12:06.025 flood2 #189  429    1.0s out=None  ours=$3.5286 foundry_left=0 BUDGET BLOCK
+01:12:06.141 flood2 #191  429    1.0s out=None  ours=$3.5286 foundry_left=0 BUDGET BLOCK
+01:12:06.201 flood2 #192  429    1.0s out=None  ours=$3.5286 foundry_left=0 BUDGET BLOCK
+01:12:06.253 flood2 #193  429    1.0s out=None  ours=$3.5286 foundry_left=0 BUDGET BLOCK
+01:12:06.284 flood2 #194  429    1.0s out=None  ours=$3.5286 foundry_left=0 BUDGET BLOCK
+01:12:06.297 flood2 #195  429    1.0s out=None  ours=$3.5286 foundry_left=0 BUDGET BLOCK
+01:12:06.335 flood2 #196  429    1.0s out=None  ours=$3.5286 foundry_left=0 BUDGET BLOCK
+01:12:06.365 flood2 #197  429    1.0s out=None  ours=$3.5286 foundry_left=0 BUDGET BLOCK
+01:10:43.985 flood2 #102  200   83.5s out=4000  ours=$3.5687 foundry_left=0.635968 
+01:12:06.622 flood2 #199  429    1.0s out=None  ours=$3.5687 foundry_left=0 BUDGET BLOCK
+01:12:06.615 flood2 #198  429    1.0s out=None  ours=$3.5687 foundry_left=0 BUDGET BLOCK
+01:12:06.647 flood2 #201  429    1.0s out=None  ours=$3.5687 foundry_left=0 BUDGET BLOCK
+01:12:06.622 flood2 #200  429    1.1s out=None  ours=$3.5687 foundry_left=0 BUDGET BLOCK
+01:10:47.136 flood2 #111  200   80.6s out=4000  ours=$3.6088 foundry_left=0.275208 
+01:10:47.872 flood2 #115  200   79.9s out=4000  ours=$3.6489 foundry_left=0.154954 
+01:12:06.868 flood2 #202  429    1.0s out=None  ours=$3.6489 foundry_left=0 BUDGET BLOCK
+01:12:06.979 flood2 #204  429    1.0s out=None  ours=$3.6489 foundry_left=0 BUDGET BLOCK
+01:12:06.995 flood2 #205  429    1.1s out=None  ours=$3.6489 foundry_left=0 BUDGET BLOCK
+01:12:07.165 flood2 #206  429    1.0s out=None  ours=$3.6489 foundry_left=0 BUDGET BLOCK
+01:12:07.341 flood2 #207  429    1.0s out=None  ours=$3.6489 foundry_left=0 BUDGET BLOCK
+01:12:07.379 flood2 #208  429    1.0s out=None  ours=$3.6489 foundry_left=0 BUDGET BLOCK
+01:12:07.499 flood2 #211  429    1.0s out=None  ours=$3.6489 foundry_left=0 BUDGET BLOCK
+01:12:07.499 flood2 #212  429    1.0s out=None  ours=$3.6489 foundry_left=0 BUDGET BLOCK
+01:12:07.498 flood2 #210  429    1.1s out=None  ours=$3.6489 foundry_left=0 BUDGET BLOCK
+01:12:07.788 flood2 #215  429    1.0s out=None  ours=$3.6489 foundry_left=0 BUDGET BLOCK
+01:12:07.769 flood2 #214  429    1.0s out=None  ours=$3.6489 foundry_left=0 BUDGET BLOCK
+01:12:07.890 flood2 #216  429    1.0s out=None  ours=$3.6489 foundry_left=0 BUDGET BLOCK
+01:10:46.571 flood2 #110  200   82.9s out=4000  ours=$3.6890 foundry_left=0.315294 
+01:10:47.604 flood2 #114  200   82.0s out=4000  ours=$3.7291 foundry_left=0.19504 
+01:12:08.567 flood2 #218  429    1.0s out=None  ours=$3.7291 foundry_left=0 BUDGET BLOCK
+01:10:49.268 flood2 #117  200   80.4s out=4000  ours=$3.7692 foundry_left=0.154954 
+01:12:08.905 flood2 #219  429    1.0s out=None  ours=$3.7692 foundry_left=0 BUDGET BLOCK
+01:12:08.905 flood2 #220  429    1.0s out=None  ours=$3.7692 foundry_left=0 BUDGET BLOCK
+01:10:47.459 flood2 #113  200   82.5s out=4000  ours=$3.8092 foundry_left=0.19504 
+01:12:09.155 flood2 #223  429    1.0s out=None  ours=$3.8092 foundry_left=0 BUDGET BLOCK
+01:12:09.274 flood2 #225  429    1.0s out=None  ours=$3.8092 foundry_left=0 BUDGET BLOCK
+01:12:09.266 flood2 #224  429    1.0s out=None  ours=$3.8092 foundry_left=0 BUDGET BLOCK
+01:10:48.865 flood2 #116  200   81.5s out=4000  ours=$3.8493 foundry_left=0.154954 
+01:12:09.344 flood2 #228  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:09.437 flood2 #229  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:09.610 flood2 #232  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:09.644 flood2 #233  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:09.701 flood2 #236  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:09.666 flood2 #234  429    1.1s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:09.671 flood2 #235  429    1.1s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:09.954 flood2 #237  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:09.975 flood2 #238  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:09.993 flood2 #239  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:10.181 flood2 #241  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:10.415 flood2 #244  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:10.506 flood2 #245  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:10.529 flood2 #246  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:10.596 flood2 #247  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:10.813 flood2 #248  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:10.821 flood2 #249  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:10.945 flood2 #250  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:11.644 flood2 #251  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:11.967 flood2 #252  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:12.235 flood2 #254  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:12.336 flood2 #255  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:12.337 flood2 #256  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:12.364 flood2 #257  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:12.513 flood2 #258  429    1.1s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:12.722 flood2 #259  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:12.730 flood2 #261  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:12.723 flood2 #260  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:13.047 flood2 #265  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:13.048 flood2 #266  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:13.224 flood2 #267  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:13.462 flood2 #268  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:13.644 flood2 #271  429    1.1s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:13.878 flood2 #272  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:13.879 flood2 #273  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:14.010 flood2 #274  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:14.688 flood2 #275  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:15.026 flood2 #276  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:15.274 flood2 #277  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:15.419 flood2 #279  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:15.418 flood2 #278  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:15.434 flood2 #280  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:15.628 flood2 #281  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:15.766 flood2 #282  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:15.773 flood2 #284  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:16.106 flood2 #285  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:16.107 flood2 #286  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:16.256 flood2 #287  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:16.745 flood2 #289  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:16.958 flood2 #291  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:16.957 flood2 #290  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:17.023 flood2 #292  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:17.730 flood2 #293  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:18.064 flood2 #294  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:18.316 flood2 #295  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:18.510 flood2 #296  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:18.511 flood2 #297  429    1.1s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:18.512 flood2 #298  429    1.1s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:18.799 flood2 #300  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:18.820 flood2 #301  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:19.160 flood2 #302  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:19.161 flood2 #303  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:19.328 flood2 #304  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:19.793 flood2 #305  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:20.029 flood2 #306  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:20.746 flood2 #309  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:21.108 flood2 #310  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:21.577 flood2 #312  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:21.597 flood2 #313  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:21.877 flood2 #315  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:21.898 flood2 #316  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:22.228 flood2 #318  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:22.380 flood2 #319  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:22.851 flood2 #320  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:23.090 flood2 #321  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:24.163 flood2 #323  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:24.616 flood2 #324  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:24.630 flood2 #325  429    1.1s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:24.961 flood2 #327  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:24.960 flood2 #326  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:25.283 flood2 #328  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:25.464 flood2 #329  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:25.898 flood2 #330  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:26.171 flood2 #331  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:27.712 flood2 #334  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:27.657 flood2 #333  429    1.1s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:28.031 flood2 #335  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:28.032 flood2 #336  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:28.511 flood2 #338  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:28.939 flood2 #339  429    1.1s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:29.225 flood2 #340  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:30.797 flood2 #342  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:30.797 flood2 #341  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:31.126 flood2 #344  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:31.542 flood2 #345  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:32.046 flood2 #346  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:32.248 flood2 #347  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:33.893 flood2 #348  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:33.894 flood2 #349  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:34.177 flood2 #350  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:34.594 flood2 #351  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:35.090 flood2 #352  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:35.283 flood2 #353  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:36.986 flood2 #355  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:37.257 flood2 #356  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:37.659 flood2 #357  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:40.059 flood2 #360  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:40.303 flood2 #361  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:40.691 flood2 #362  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:43.105 flood2 #363  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:43.337 flood2 #364  429    1.1s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:46.122 flood2 #366  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:46.443 flood2 #367  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:49.520 flood2 #369  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+01:12:52.577 flood2 #370  429    1.0s out=None  ours=$3.8493 foundry_left=0 BUDGET BLOCK
+  stop launching: 60 s of tries after the first block
+01:11:49.961 flood2 #118  200   76.4s out=4000  ours=$3.8894 foundry_left=0.074788 
+01:11:53.404 flood2 #119  200   77.3s out=4000  ours=$3.9295 foundry_left=- 
+01:12:00.850 flood2 #145  200   77.5s out=4000  ours=$3.9696 foundry_left=- 
+01:12:00.553 flood2 #143  200   79.3s out=4000  ours=$4.0097 foundry_left=- 
+01:12:00.915 flood2 #146  200   79.7s out=4000  ours=$4.0497 foundry_left=- 
+01:12:00.176 flood2 #136  200   80.7s out=4000  ours=$4.0898 foundry_left=- 
+01:12:02.895 flood2 #157  200   79.5s out=4000  ours=$4.1299 foundry_left=- 
+01:12:04.298 flood2 #175  200   78.5s out=4000  ours=$4.1700 foundry_left=- 
+01:12:07.630 flood2 #213  200   76.0s out=4000  ours=$4.2101 foundry_left=- 
+01:12:06.887 flood2 #203  200   77.1s out=4000  ours=$4.2502 foundry_left=- 
+01:12:06.041 flood2 #190  200   79.5s out=4000  ours=$4.2902 foundry_left=- 
+01:12:08.920 flood2 #221  200   77.2s out=4000  ours=$4.3303 foundry_left=- 
+01:12:09.054 flood2 #222  200   77.3s out=4000  ours=$4.3704 foundry_left=- 
+01:12:05.943 flood2 #188  200   81.9s out=4000  ours=$4.4105 foundry_left=- 
+01:12:10.391 flood2 #242  200   77.8s out=4000  ours=$4.4506 foundry_left=- 
+01:12:09.314 flood2 #226  200   78.9s out=4000  ours=$4.4907 foundry_left=- 
+01:12:08.200 flood2 #217  200   80.1s out=4000  ours=$4.5308 foundry_left=- 
+01:12:05.505 flood2 #183  200   84.1s out=4000  ours=$4.5708 foundry_left=- 
+01:12:13.570 flood2 #269  200   76.6s out=4000  ours=$4.6109 foundry_left=- 
+01:12:12.754 flood2 #263  200   77.9s out=4000  ours=$4.6510 foundry_left=- 
+01:12:07.410 flood2 #209  200   83.5s out=4000  ours=$4.6911 foundry_left=- 
+01:12:09.491 flood2 #230  200   81.6s out=4000  ours=$4.7312 foundry_left=- 
+01:12:10.070 flood2 #240  200   81.6s out=4000  ours=$4.7713 foundry_left=- 
+01:12:09.590 flood2 #231  200   82.4s out=4000  ours=$4.8113 foundry_left=- 
+01:12:09.326 flood2 #227  200   83.0s out=4000  ours=$4.8514 foundry_left=- 
+01:12:12.744 flood2 #262  200   79.8s out=4000  ours=$4.8915 foundry_left=- 
+01:12:10.392 flood2 #243  200   82.8s out=4000  ours=$4.9316 foundry_left=- 
+01:12:15.766 flood2 #283  200   77.6s out=4000  ours=$4.9717 foundry_left=- 
+01:12:13.571 flood2 #270  200   79.8s out=4000  ours=$5.0118 foundry_left=- 
+01:12:11.967 flood2 #253  200   81.5s out=4000  ours=$5.0519 foundry_left=- 
+01:12:13.047 flood2 #264  200   82.6s out=4000  ours=$5.0919 foundry_left=- 
+01:12:18.671 flood2 #299  200   77.8s out=4000  ours=$5.1320 foundry_left=- 
+01:12:16.500 flood2 #288  200   82.1s out=4000  ours=$5.1721 foundry_left=- 
+01:12:21.396 flood2 #311  200   77.8s out=4000  ours=$5.2122 foundry_left=- 
+01:12:20.053 flood2 #308  200   81.3s out=4000  ours=$5.2523 foundry_left=- 
+01:12:21.610 flood2 #314  200   79.9s out=4000  ours=$5.2924 foundry_left=- 
+01:12:20.040 flood2 #307  200   81.6s out=4000  ours=$5.3324 foundry_left=- 
+01:12:22.210 flood2 #317  200   81.2s out=4000  ours=$5.3725 foundry_left=- 
+01:12:23.788 flood2 #322  200   80.5s out=4000  ours=$5.4126 foundry_left=- 
+01:12:27.204 flood2 #332  200   80.3s out=4000  ours=$5.4527 foundry_left=- 
+01:12:28.364 flood2 #337  200   80.3s out=4000  ours=$5.4928 foundry_left=- 
+01:12:36.985 flood2 #354  200   77.7s out=4000  ours=$5.5329 foundry_left=- 
+01:12:38.108 flood2 #358  200   77.9s out=4000  ours=$5.5730 foundry_left=- 
+01:12:31.125 flood2 #343  200   85.3s out=4000  ours=$5.6130 foundry_left=- 
+01:12:38.335 flood2 #359  200   84.6s out=4000  ours=$5.6531 foundry_left=- 
+01:12:43.753 flood2 #365  200   82.6s out=4000  ours=$5.6932 foundry_left=- 
+01:12:49.159 flood2 #368  200   82.5s out=4000  ours=$5.7333 foundry_left=- 
+# Week 33 budget cap runs (our own count)
+
+Written 2026-12-02T01:14:11.696Z. Money = response usage x retail price table in bud33.py.
+
+| lane | cap | spent | past cap | at 1st block | in flight then | 200s sent after block | 200s with no cap headers | s cap->block | blocks | rate 429 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| flood2 (sol-flood2, 48 at once) | $2.00 | $5.7333 | $3.7333 | $2.0455 | 47 ($1.8840) | 45 ($1.8038) | 63 of 143 | 0.7 | 206 | 0 |
+wrote results/flood2/SUMMARY.md
+[01:14:11Z] router prices
+gpt-5            in 0.45 cached None out 30.0   (4 meters)
+      5 mini pp Inp Gl 1M Tokens 0.45 1M
+      5.5 ShortCo opt Gl 1M Tokens 30.0 1M
+      5.5 ShortCo inp Gl 1M Tokens 5.0 1M
+      5.5 ShortCo PP inp Gl 1M Tokens 12.5 1M
+gpt-5-mini       in None cached None out None   (0 meters)
+Traceback (most recent call last):
+  File "bud33.py", line 651, in <module>
+    main()
+    ~~~~^^
+  File "bud33.py", line 643, in main
+    prices()
+    ~~~~~~^^
+  File "bud33.py", line 574, in prices
+    items = json.loads(http("GET", url)[2]).get("Items", [])
+            ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/json/__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/json/decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.14/lib/python3.14/json/decoder.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+[01:14:30Z] waiting for slow
+# Week 33 budget cap runs (our own count)
+
+Written 2026-12-02T01:59:14.489Z. Money = response usage x retail price table in bud33.py.
+
+| lane | cap | spent | past cap | at 1st block | in flight then | 200s sent after block | 200s with no cap headers | s cap->block | blocks | rate 429 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| probe (sol-flood33, 12 at once) | $0.50 | $1.4442 | $0.9442 | $0.5623 | 11 ($0.4409) | 11 ($0.4409) | 21 of 36 | 4.0 | 30 | 0 |
+| probe2 (sol-probe2, 12 at once) | $0.50 | $1.0026 | $0.5026 | $0.5617 | 11 ($0.4409) | 0 ($0.0000) | 0 of 25 | 1.9 | 183 | 0 |
+| slow (sol-slow33, 1 at once) | $2.00 | $2.0042 | $0.0042 | $2.0042 | 0 ($0.0000) | 0 ($0.0000) | 0 of 50 | 0.0 | 20 | 0 |
+| flood1 (sol-flood33, 48 at once) | $2.00 | $3.8882 | $1.8882 | $2.0043 | 47 ($1.8840) | 0 ($0.0000) | 1 of 97 | 0.0 | 585 | 32 |
+| flood2 (sol-flood2, 48 at once) | $2.00 | $5.7333 | $3.7333 | $2.0455 | 47 ($1.8840) | 45 ($1.8038) | 63 of 143 | 0.7 | 206 | 0 |
+| flood3 (sol-flood33, 48 at once) | $2.00 | $3.8883 | $1.8883 | $2.0044 | 47 ($1.8840) | 0 ($0.0000) | 0 of 97 | 0.0 | 591 | 32 |
+| router (router-quality, 12 at once) | $2.00 | $0.0004 | $-1.9996 | $0.0003 | 10 ($0.0001) | 18 ($0.0001) | 43 of 70 | None | 22 | 0 |
+wrote results/SUMMARY.md
+[01:59:14Z] all done
